@@ -793,15 +793,6 @@ OPENAI_API_KEY=your-key  npx mcp-eval evals.ts index.ts
 
    Thanks to @lizhuangs
 
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request to
-[https://github.com/benborla/mcp-server-mysql](https://github.com/benborla/mcp-server-mysql)
-
-## Many Thanks to the following Contributors
-
-[![Contributors](https://contrib.rocks/image?repo=benborla/mcp-server-mysql)](https://github.com/benborla/mcp-server-mysql/graphs/contributors)
-
 ### Development Setup
 
 1. Clone the repository
