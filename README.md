@@ -1,8 +1,7 @@
 # MCP Server for MySQL - Claude Code Edition
 
 > **🚀 This is a modified version optimized for Claude Code with SSH tunnel support**  
-> **Original Author:** [@benborla29](https://github.com/benborla)  
-> **Original Repository:** [https://github.com/benborla/mcp-server-mysql](https://github.com/benborla/mcp-server-mysql)  
+> **Original Author:** [@lecodeurdu63](https://github.com/lecodeurdu63)   
 > **License:** MIT  
 
 ## MCP Server for MySQL based on NodeJS
